@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "endcityfinder",
+  "version": "1.0.0",
+  "name": "End City Finder",
+  "description": "Zeigt im End die 10 nächsten End-Cities im Umkreis von 5000 Blöcken an (Einzelspieler).",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.endcityfinder.EndCityFinderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
